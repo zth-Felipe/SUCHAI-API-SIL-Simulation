@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsil.a CMakeFiles/sil.dir/src/sil_hal.c.o CMakeFiles/sil.dir/src/time_sync.c.o
+/usr/bin/ranlib libsil.a

@@ -1,0 +1,4 @@
+Cannot generate into /home/felipesolis/Escritorio/Documentos/Tesis/InterfaceFS-Simulator
+It is already used for project /home/zth-felipe/Escritorio/Tesis/InterfaceFS-Simulator
+
+Please either delete it manually or select another generation directory

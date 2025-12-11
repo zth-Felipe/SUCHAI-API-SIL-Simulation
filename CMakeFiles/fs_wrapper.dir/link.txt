@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/fs_wrapper.dir/link.d CMakeFiles/fs_wrapper.dir/src/fs_wrapper.c.o -o fs_wrapper  -lzmq

@@ -1,0 +1,7 @@
+/home/zth-felipe/Escritorio/Tesis/InterfaceFS-Simulator/CMakeFiles/fs_wrapper.dir
+/home/zth-felipe/Escritorio/Tesis/InterfaceFS-Simulator/CMakeFiles/edit_cache.dir
+/home/zth-felipe/Escritorio/Tesis/InterfaceFS-Simulator/CMakeFiles/rebuild_cache.dir
+/home/zth-felipe/Escritorio/Tesis/InterfaceFS-Simulator/CMakeFiles/list_install_components.dir
+/home/zth-felipe/Escritorio/Tesis/InterfaceFS-Simulator/CMakeFiles/install.dir
+/home/zth-felipe/Escritorio/Tesis/InterfaceFS-Simulator/CMakeFiles/install/local.dir
+/home/zth-felipe/Escritorio/Tesis/InterfaceFS-Simulator/CMakeFiles/install/strip.dir
