@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/suchai_sil.dir/link.d CMakeFiles/suchai_sil.dir/src/fs_wrapper.c.o -o suchai_sil  libsil.a -lzmq -lm -lpthread

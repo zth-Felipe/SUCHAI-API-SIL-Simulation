@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/proxy_server.dir/link.d CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o -o proxy_server  /usr/lib/libzmq.so

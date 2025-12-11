@@ -1,35 +1,33 @@
-# Versión mínima de CMake
 cmake_minimum_required(VERSION 3.10)
+project(api_interface_sl_c C)
 
-# Nombre del proyecto
-project(InterfaceSuchaiSIL C)
+# --- Found Dependencies ---
+find_package(Threads REQUIRED)
 
-# Establecer el estándar de C
-set(CMAKE_C_STANDARD 11)
-set(CMAKE_C_STANDARD_REQUIRED True)
+# --- Find ZMQ ---
+find_path(ZMQ_INCLUDE_DIR zmq.h
+        HINTS /usr/include /usr/local/include)
+find_library(ZMQ_LIBRARY NAMES zmq
+        HINTS /usr/lib /usr/local/lib)
+if(NOT ZMQ_INCLUDE_DIR OR NOT ZMQ_LIBRARY)
+    message(FATAL_ERROR "Don find ZeroMQ (libzmq). runed 'sudo pacman -S zeromq'?")
+endif()
+message(STATUS "Found ZeroMQ Include: ${ZMQ_INCLUDE_DIR}")
+message(STATUS "Found ZeroMQ Library: ${ZMQ_LIBRARY}")
 
-# --- Encontrar la biblioteca ZeroMQ ---
+# --- Include librery ---
+include_directories(Include)
+include_directories(${ZMQ_INCLUDE_DIR})
+add_library(cjson Include/Lib/cJSON.c Include/Lib/cJSON.h)
+target_include_directories(cjson PUBLIC Include/Lib)
 
-# 1. Encontrar la herramienta PkgConfig, que sabe dónde están las bibliotecas
-find_package(PkgConfig REQUIRED)
+# --- Define executes ---
+add_executable(time_server Services/TimeServer/timeServer.c
+        Services/TimeServer/timeServer.h)
+add_executable(proxy_server Services/ProxyServer/proxyServer.c)
+add_executable(sil_orchestrator Services/sil_orchestrator.c)
 
-# 2. Usar PkgConfig para encontrar 'libzmq'
-#    Esto crea las variables ZMQ_INCLUDE_DIRS y ZMQ_LIBRARIES
-pkg_check_modules(ZMQ REQUIRED libzmq)
-
-# --- Compilar el ejecutable ---
-
-# 1. Añadir el ejecutable (se llamará 'fs_wrapper')
-add_executable(fs_wrapper src/fs_wrapper.c)
-
-# 2. Decirle a CMake que incluya los directorios de cabecera de ZMQ
-#    (para que pueda encontrar #include <zmq.h>)
-target_include_directories(fs_wrapper PRIVATE ${ZMQ_INCLUDE_DIRS})
-
-# 3. Decirle a CMake que enlace la biblioteca ZMQ
-#    (equivalente a usar -lzmq al compilar)
-target_link_libraries(fs_wrapper PRIVATE ${ZMQ_LIBRARIES})
-
-# --- Opcional: Crear un objetivo de instalación ---
-# (Esto te permite instalar el ejecutable con 'sudo make install')
-install(TARGETS fs_wrapper DESTINATION bin)
+# --- ENLAZAR EJECUTABLES ---
+target_link_libraries(time_server PRIVATE ${ZMQ_LIBRARY} Threads::Threads)
+target_link_libraries(proxy_server PRIVATE ${ZMQ_LIBRARY} Threads::Threads)
+target_link_libraries(sil_orchestrator PRIVATE ${ZMQ_LIBRARY} Threads::Threads cjson)
