@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I/home/felipesolis/Documentos/Tesis/SuchaiFlightSoftware/ALPHA/Include
+C_INCLUDES = -I/home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Include
 
 C_FLAGS = 
 

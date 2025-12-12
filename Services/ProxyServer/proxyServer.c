@@ -12,7 +12,6 @@
  */
 int main(void) {
     void *context = zmq_ctx_new();
-
     // --- Frontend ---
     // The side that listens to customers (Flight Software)
     // Use ZMQ_ROUTER to accept multiple REQ connections.
@@ -23,7 +22,6 @@ int main(void) {
         perror("Frontend zmq_bind falló");
         return -1;
     }
-
     // --- Backend ---
     // The side that talks to the workers (The Simulator)
     // Use ZMQ_DEALER to distribute work to REP workers.
@@ -34,14 +32,11 @@ int main(void) {
         perror("Backend zmq_bind failed");
         return -1;
     }
-    printf("Proxy started. Frontend (ROUTER) in port %s. Backend (DEALER) in port %s.\n",
-           FRONTEND_PORT, BACKEND_PORT);
-
+    printf("\nProxy started. Frontend (ROUTER) in port %s. Backend (DEALER) in port %s.\n", FRONTEND_PORT, BACKEND_PORT);
     // Start the ZMQ proxy device.
     // This feature locks the thread and handles all traffic
     // between the frontend and the backend automatically.
     zmq_proxy(frontend, backend, NULL);
-
     zmq_close(frontend);
     zmq_close(backend);
     zmq_ctx_destroy(context);

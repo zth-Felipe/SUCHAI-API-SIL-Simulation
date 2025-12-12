@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/felipesolis/Documentos/Tesis/SuchaiFlightSoftware/ALPHA/build/cmake_install.cmake"
+		"/home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

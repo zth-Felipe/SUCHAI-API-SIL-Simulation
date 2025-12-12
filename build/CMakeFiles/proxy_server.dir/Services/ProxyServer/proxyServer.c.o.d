@@ -1,5 +1,5 @@
 CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o: \
- /home/felipesolis/Documentos/Tesis/SuchaiFlightSoftware/ALPHA/Services/ProxyServer/proxyServer.c \
+ /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/ProxyServer/proxyServer.c \
  /usr/include/stdc-predef.h /usr/include/zmq.h /usr/include/errno.h \
  /usr/include/features.h /usr/include/features-time64.h \
  /usr/include/bits/wordsize.h /usr/include/bits/timesize.h \
@@ -41,4 +41,4 @@ CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o: \
  /usr/include/bits/atomic_wide_counter.h /usr/include/bits/struct_mutex.h \
  /usr/include/bits/struct_rwlock.h /usr/include/bits/sigthread.h \
  /usr/include/bits/signal_ext.h \
- /home/felipesolis/Documentos/Tesis/SuchaiFlightSoftware/ALPHA/Include/config.h
+ /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Include/config.h

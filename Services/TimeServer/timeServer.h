@@ -17,13 +17,15 @@
 double g_current_sim_time = 0.0;
 double g_simulation_speed = 1.0; // 1x normal, 10x fast, 0.5x slow
 pthread_mutex_t g_time_mutex;
+bool g_running = true;           // To close the program cleanly
 
 // ---- Thread 1: simulated time ----
 /**
- * Este hilo corre en bucle, actualizando el g_current_sim_time
- * basado en la velocidad de la simulación.
+ * This thread runs in a loop, updating g_current_sim_time
+ * based on the simulation speed.
  */
-void *simulation_loop(void *arg) {
+void *simulation_loop(void *arg)
+{
     printf("Simulated Time Thread\n");
     printf("Tick: %dms, Sleep: %dx\n", SIM_TICK_RATE_HZ, SIM_SLEEP_USEC);
     // This is the amount of base simulation time that advances per second.
@@ -51,44 +53,34 @@ void *simulation_loop(void *arg) {
 // ---- Thread 2: ZMQ Publisher ----
 
 /**
- * Este hilo corre en bucle, publicando la hora actual
- * a la frecuencia definida (PUBLISH_RATE_HZ).
+ * This thread runs in a loop, publishing the current time
+ * at the defined frequency (PUBLISH_RATE_HZ).
  */
-void *publisher_loop(void *arg) {
+void *publisher_loop(void *arg)
+{
     void *publisher = (void *)arg;
 
-    // Calcular el intervalo de publicación en microsegundos
-    const long publish_interval_usec = 1000000 / PUBLISH_RATE_HZ;
-    printf("Hilo Publicador (Tasa: %d Hz / cada %ld usec)\n",
-           PUBLISH_RATE_HZ, publish_interval_usec);
-
+    // Calculate the publication interval in microseconds
+    const long publish_interval_sec = 1000000 / PUBLISH_RATE_HZ;
+    printf("Thread Publisher (Rate: %d Hz / every %ld sec)\n", PUBLISH_RATE_HZ, publish_interval_sec);
     while (1) {
-        usleep(publish_interval_usec); // Dormir hasta la próxima publicación
-
+        usleep(publish_interval_sec); // Sleep until the next post
         double time_copy;
         double speed_copy;
-
-        // --- SECCIÓN CRÍTICA ---
-        // Bloqueamos el mutex para leer de forma segura el tiempo y la velocidad
+        // Lock the mutex to securely read the time and speed
         pthread_mutex_lock(&g_time_mutex);
         time_copy = g_current_sim_time;
         speed_copy = g_simulation_speed;
         pthread_mutex_unlock(&g_time_mutex);
-        // --- FIN SECCIÓN CRÍTICA ---
-
-        // Preparar el mensaje
-        // Tópico: "sim/time", Payload: "timestamp speed"
+        // Prepare the message
+        // Topic: "sim/time", Payload: "timestamp speed"
         char message[256];
         sprintf(message, "sim/time %f %f", time_copy, speed_copy);
-
-        // --- AGREGAR EL PRINTF AQUÍ ---
-        // Imprime el tiempo actual en la consola, %f imprime 6 decimales.
-        // Usamos \r (retorno de carro) para que la línea se sobrescriba.
+        // Prints the current time to the console; %f prints 6 decimal places.
+        // Uses \r (carriage return) to overwrite the line.
         printf("\rSim Time: %0.3f, Speed: %0.1f", time_copy, speed_copy);
-        fflush(stdout); // Forza a la consola a imprimir la línea ahora
-        // -----------------------------
-
-        // Enviar el mensaje
+        fflush(stdout); // Force the console to print the line now
+        // Send mesage
         zmq_send(publisher, message, strlen(message), 0);
     }
     return NULL;
