@@ -2,7 +2,7 @@ time_server: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o \
-  CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o \
+  CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o \
   /usr/lib/libzmq.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/libgcc.a \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/libgcc_s.so \
@@ -52,7 +52,7 @@ time_server: \
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o:
 
-CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o:
+CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o:
 
 /usr/lib/libzmq.so:
 

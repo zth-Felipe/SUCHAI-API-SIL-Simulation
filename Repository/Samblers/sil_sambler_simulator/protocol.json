@@ -1,0 +1,33 @@
+{
+  "OBC": {
+    "id": 1,
+    "cmds": {
+      "TEMP": 0
+    }
+  },
+  "EPS": {
+    "id": 2,
+    "cmds": {
+      "HKP": 0,
+      "SET": 1,
+      "HEATER": 2,
+      "RESET": 3
+    }
+  },
+  "ADCS": {
+    "id": 3,
+    "cmds": {
+      "MAG": 0,
+      "GYR": 1,
+      "SUN": 2,
+      "MTT": 3
+    }
+  },
+  "CAMERA": {
+    "id": 4,
+    "cmds": {
+      "SIZE": 0,
+      "TAKE": 1
+    }
+  }
+}

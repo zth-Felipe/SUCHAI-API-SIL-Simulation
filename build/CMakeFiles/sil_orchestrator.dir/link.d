@@ -2,7 +2,7 @@ sil_orchestrator: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o \
-  CMakeFiles/sil_orchestrator.dir/Services/sil_orchestrator.c.o \
+  CMakeFiles/sil_orchestrator.dir/Controllers/sil_orchestrator.c.o \
   /usr/lib/libzmq.so \
   libcjson.a \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/libgcc.a \
@@ -53,7 +53,7 @@ sil_orchestrator: \
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o:
 
-CMakeFiles/sil_orchestrator.dir/Services/sil_orchestrator.c.o:
+CMakeFiles/sil_orchestrator.dir/Controllers/sil_orchestrator.c.o:
 
 /usr/lib/libzmq.so:
 

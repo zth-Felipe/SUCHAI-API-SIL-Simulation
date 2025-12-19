@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/test_flight_software.dir/link.d CMakeFiles/test_flight_software.dir/Examples/test_flight_software.c.o -o test_flight_software  /usr/lib/libzmq.so libcjson.a

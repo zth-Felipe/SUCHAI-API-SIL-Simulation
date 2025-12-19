@@ -1,7 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/proxy_server.dir/link.d"
-  "CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o"
-  "CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o.d"
+  "CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o"
+  "CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o.d"
   "proxy_server"
   "proxy_server.pdb"
 )

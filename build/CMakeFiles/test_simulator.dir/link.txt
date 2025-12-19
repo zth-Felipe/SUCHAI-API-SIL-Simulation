@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/test_simulator.dir/link.d CMakeFiles/test_simulator.dir/Examples/test_simulator.c.o -o test_simulator  /usr/lib/libzmq.so libcjson.a

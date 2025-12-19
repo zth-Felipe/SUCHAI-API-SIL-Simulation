@@ -1,1 +1,1 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/time_server.dir/link.d CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o -o time_server  /usr/lib/libzmq.so
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/time_server.dir/link.d CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o -o time_server  /usr/lib/libzmq.so

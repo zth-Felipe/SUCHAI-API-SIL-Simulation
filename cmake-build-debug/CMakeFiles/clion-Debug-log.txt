@@ -11,5 +11,5 @@
 -- Found ZeroMQ Include: /usr/include
 -- Found ZeroMQ Library: /usr/lib/libzmq.so
 -- Configuring done (0.5s)
--- Generating done (0.0s)
+-- Generating done (0.1s)
 -- Build files have been written to: /home/felipesolis/Escritorio/Documentos/Tesis/InterfaceFS-Simulator/v1.4/cmake-build-debug

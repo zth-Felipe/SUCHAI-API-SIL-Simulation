@@ -72,28 +72,28 @@ include CMakeFiles/proxy_server.dir/flags.make
 CMakeFiles/proxy_server.dir/codegen:
 .PHONY : CMakeFiles/proxy_server.dir/codegen
 
-CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o: CMakeFiles/proxy_server.dir/flags.make
-CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o: /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/ProxyServer/proxyServer.c
-CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o: CMakeFiles/proxy_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o -MF CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o.d -o CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o -c /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/ProxyServer/proxyServer.c
+CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o: CMakeFiles/proxy_server.dir/flags.make
+CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o: /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Controllers/ProxyServer/proxyServer.c
+CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o: CMakeFiles/proxy_server.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o -MF CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o.d -o CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o -c /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Controllers/ProxyServer/proxyServer.c
 
-CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/ProxyServer/proxyServer.c > CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.i
+CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Controllers/ProxyServer/proxyServer.c > CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.i
 
-CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/ProxyServer/proxyServer.c -o CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.s
+CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Controllers/ProxyServer/proxyServer.c -o CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.s
 
 # Object files for target proxy_server
 proxy_server_OBJECTS = \
-"CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o"
+"CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o"
 
 # External object files for target proxy_server
 proxy_server_EXTERNAL_OBJECTS =
 
-proxy_server: CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o
+proxy_server: CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o
 proxy_server: CMakeFiles/proxy_server.dir/build.make
 proxy_server: CMakeFiles/proxy_server.dir/compiler_depend.ts
 proxy_server: /usr/lib/libzmq.so

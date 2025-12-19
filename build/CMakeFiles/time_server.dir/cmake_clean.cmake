@@ -1,7 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/time_server.dir/link.d"
-  "CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o"
-  "CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o.d"
+  "CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o"
+  "CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o.d"
   "time_server"
   "time_server.pdb"
 )

@@ -59,7 +59,6 @@ void *simulation_loop(void *arg)
 void *publisher_loop(void *arg)
 {
     void *publisher = (void *)arg;
-
     // Calculate the publication interval in microseconds
     const long publish_interval_sec = 1000000 / PUBLISH_RATE_HZ;
     printf("Thread Publisher (Rate: %d Hz / every %ld sec)\n", PUBLISH_RATE_HZ, publish_interval_sec);

@@ -72,28 +72,28 @@ include CMakeFiles/time_server.dir/flags.make
 CMakeFiles/time_server.dir/codegen:
 .PHONY : CMakeFiles/time_server.dir/codegen
 
-CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o: CMakeFiles/time_server.dir/flags.make
-CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o: /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/TimeServer/timeServer.c
-CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o: CMakeFiles/time_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o -MF CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o.d -o CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o -c /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/TimeServer/timeServer.c
+CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o: CMakeFiles/time_server.dir/flags.make
+CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o: /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Controllers/TimeServer/timeServer.c
+CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o: CMakeFiles/time_server.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o -MF CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o.d -o CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o -c /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Controllers/TimeServer/timeServer.c
 
-CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/TimeServer/timeServer.c > CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.i
+CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Controllers/TimeServer/timeServer.c > CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.i
 
-CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Services/TimeServer/timeServer.c -o CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.s
+CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/felipesolis/Documentos/Tesis/InterfaceFS-Simulator/v1.4/Controllers/TimeServer/timeServer.c -o CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.s
 
 # Object files for target time_server
 time_server_OBJECTS = \
-"CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o"
+"CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o"
 
 # External object files for target time_server
 time_server_EXTERNAL_OBJECTS =
 
-time_server: CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o
+time_server: CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o
 time_server: CMakeFiles/time_server.dir/build.make
 time_server: CMakeFiles/time_server.dir/compiler_depend.ts
 time_server: /usr/lib/libzmq.so

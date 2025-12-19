@@ -168,6 +168,78 @@ sil_orchestrator/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/sil_orchestrator.dir/build.make CMakeFiles/sil_orchestrator.dir/build
 .PHONY : sil_orchestrator/fast
 
+Controllers/ProxyServer/proxyServer.o: Controllers/ProxyServer/proxyServer.c.o
+.PHONY : Controllers/ProxyServer/proxyServer.o
+
+# target to build an object file
+Controllers/ProxyServer/proxyServer.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxy_server.dir/build.make CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.o
+.PHONY : Controllers/ProxyServer/proxyServer.c.o
+
+Controllers/ProxyServer/proxyServer.i: Controllers/ProxyServer/proxyServer.c.i
+.PHONY : Controllers/ProxyServer/proxyServer.i
+
+# target to preprocess a source file
+Controllers/ProxyServer/proxyServer.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxy_server.dir/build.make CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.i
+.PHONY : Controllers/ProxyServer/proxyServer.c.i
+
+Controllers/ProxyServer/proxyServer.s: Controllers/ProxyServer/proxyServer.c.s
+.PHONY : Controllers/ProxyServer/proxyServer.s
+
+# target to generate assembly for a file
+Controllers/ProxyServer/proxyServer.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxy_server.dir/build.make CMakeFiles/proxy_server.dir/Controllers/ProxyServer/proxyServer.c.s
+.PHONY : Controllers/ProxyServer/proxyServer.c.s
+
+Controllers/TimeServer/timeServer.o: Controllers/TimeServer/timeServer.c.o
+.PHONY : Controllers/TimeServer/timeServer.o
+
+# target to build an object file
+Controllers/TimeServer/timeServer.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/time_server.dir/build.make CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.o
+.PHONY : Controllers/TimeServer/timeServer.c.o
+
+Controllers/TimeServer/timeServer.i: Controllers/TimeServer/timeServer.c.i
+.PHONY : Controllers/TimeServer/timeServer.i
+
+# target to preprocess a source file
+Controllers/TimeServer/timeServer.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/time_server.dir/build.make CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.i
+.PHONY : Controllers/TimeServer/timeServer.c.i
+
+Controllers/TimeServer/timeServer.s: Controllers/TimeServer/timeServer.c.s
+.PHONY : Controllers/TimeServer/timeServer.s
+
+# target to generate assembly for a file
+Controllers/TimeServer/timeServer.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/time_server.dir/build.make CMakeFiles/time_server.dir/Controllers/TimeServer/timeServer.c.s
+.PHONY : Controllers/TimeServer/timeServer.c.s
+
+Controllers/sil_orchestrator.o: Controllers/sil_orchestrator.c.o
+.PHONY : Controllers/sil_orchestrator.o
+
+# target to build an object file
+Controllers/sil_orchestrator.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/sil_orchestrator.dir/build.make CMakeFiles/sil_orchestrator.dir/Controllers/sil_orchestrator.c.o
+.PHONY : Controllers/sil_orchestrator.c.o
+
+Controllers/sil_orchestrator.i: Controllers/sil_orchestrator.c.i
+.PHONY : Controllers/sil_orchestrator.i
+
+# target to preprocess a source file
+Controllers/sil_orchestrator.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/sil_orchestrator.dir/build.make CMakeFiles/sil_orchestrator.dir/Controllers/sil_orchestrator.c.i
+.PHONY : Controllers/sil_orchestrator.c.i
+
+Controllers/sil_orchestrator.s: Controllers/sil_orchestrator.c.s
+.PHONY : Controllers/sil_orchestrator.s
+
+# target to generate assembly for a file
+Controllers/sil_orchestrator.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/sil_orchestrator.dir/build.make CMakeFiles/sil_orchestrator.dir/Controllers/sil_orchestrator.c.s
+.PHONY : Controllers/sil_orchestrator.c.s
+
 Include/Lib/cJSON.o: Include/Lib/cJSON.c.o
 .PHONY : Include/Lib/cJSON.o
 
@@ -192,78 +264,6 @@ Include/Lib/cJSON.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cjson.dir/build.make CMakeFiles/cjson.dir/Include/Lib/cJSON.c.s
 .PHONY : Include/Lib/cJSON.c.s
 
-Services/ProxyServer/proxyServer.o: Services/ProxyServer/proxyServer.c.o
-.PHONY : Services/ProxyServer/proxyServer.o
-
-# target to build an object file
-Services/ProxyServer/proxyServer.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxy_server.dir/build.make CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.o
-.PHONY : Services/ProxyServer/proxyServer.c.o
-
-Services/ProxyServer/proxyServer.i: Services/ProxyServer/proxyServer.c.i
-.PHONY : Services/ProxyServer/proxyServer.i
-
-# target to preprocess a source file
-Services/ProxyServer/proxyServer.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxy_server.dir/build.make CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.i
-.PHONY : Services/ProxyServer/proxyServer.c.i
-
-Services/ProxyServer/proxyServer.s: Services/ProxyServer/proxyServer.c.s
-.PHONY : Services/ProxyServer/proxyServer.s
-
-# target to generate assembly for a file
-Services/ProxyServer/proxyServer.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxy_server.dir/build.make CMakeFiles/proxy_server.dir/Services/ProxyServer/proxyServer.c.s
-.PHONY : Services/ProxyServer/proxyServer.c.s
-
-Services/TimeServer/timeServer.o: Services/TimeServer/timeServer.c.o
-.PHONY : Services/TimeServer/timeServer.o
-
-# target to build an object file
-Services/TimeServer/timeServer.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/time_server.dir/build.make CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.o
-.PHONY : Services/TimeServer/timeServer.c.o
-
-Services/TimeServer/timeServer.i: Services/TimeServer/timeServer.c.i
-.PHONY : Services/TimeServer/timeServer.i
-
-# target to preprocess a source file
-Services/TimeServer/timeServer.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/time_server.dir/build.make CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.i
-.PHONY : Services/TimeServer/timeServer.c.i
-
-Services/TimeServer/timeServer.s: Services/TimeServer/timeServer.c.s
-.PHONY : Services/TimeServer/timeServer.s
-
-# target to generate assembly for a file
-Services/TimeServer/timeServer.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/time_server.dir/build.make CMakeFiles/time_server.dir/Services/TimeServer/timeServer.c.s
-.PHONY : Services/TimeServer/timeServer.c.s
-
-Services/sil_orchestrator.o: Services/sil_orchestrator.c.o
-.PHONY : Services/sil_orchestrator.o
-
-# target to build an object file
-Services/sil_orchestrator.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/sil_orchestrator.dir/build.make CMakeFiles/sil_orchestrator.dir/Services/sil_orchestrator.c.o
-.PHONY : Services/sil_orchestrator.c.o
-
-Services/sil_orchestrator.i: Services/sil_orchestrator.c.i
-.PHONY : Services/sil_orchestrator.i
-
-# target to preprocess a source file
-Services/sil_orchestrator.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/sil_orchestrator.dir/build.make CMakeFiles/sil_orchestrator.dir/Services/sil_orchestrator.c.i
-.PHONY : Services/sil_orchestrator.c.i
-
-Services/sil_orchestrator.s: Services/sil_orchestrator.c.s
-.PHONY : Services/sil_orchestrator.s
-
-# target to generate assembly for a file
-Services/sil_orchestrator.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/sil_orchestrator.dir/build.make CMakeFiles/sil_orchestrator.dir/Services/sil_orchestrator.c.s
-.PHONY : Services/sil_orchestrator.c.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -276,18 +276,18 @@ help:
 	@echo "... proxy_server"
 	@echo "... sil_orchestrator"
 	@echo "... time_server"
+	@echo "... Controllers/ProxyServer/proxyServer.o"
+	@echo "... Controllers/ProxyServer/proxyServer.i"
+	@echo "... Controllers/ProxyServer/proxyServer.s"
+	@echo "... Controllers/TimeServer/timeServer.o"
+	@echo "... Controllers/TimeServer/timeServer.i"
+	@echo "... Controllers/TimeServer/timeServer.s"
+	@echo "... Controllers/sil_orchestrator.o"
+	@echo "... Controllers/sil_orchestrator.i"
+	@echo "... Controllers/sil_orchestrator.s"
 	@echo "... Include/Lib/cJSON.o"
 	@echo "... Include/Lib/cJSON.i"
 	@echo "... Include/Lib/cJSON.s"
-	@echo "... Services/ProxyServer/proxyServer.o"
-	@echo "... Services/ProxyServer/proxyServer.i"
-	@echo "... Services/ProxyServer/proxyServer.s"
-	@echo "... Services/TimeServer/timeServer.o"
-	@echo "... Services/TimeServer/timeServer.i"
-	@echo "... Services/TimeServer/timeServer.s"
-	@echo "... Services/sil_orchestrator.o"
-	@echo "... Services/sil_orchestrator.i"
-	@echo "... Services/sil_orchestrator.s"
 .PHONY : help
 
 

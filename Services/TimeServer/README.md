@@ -67,7 +67,7 @@ Es un bucle infinito (while (true)) que:
 
 ### 4. Protocolo de API (ZMQ)
 - Patrón: ZMQ_PUB (Publicador)
-- Puerto: TIME_SERVER_PORT (definido en Include/config.h, ej: "5558")
+- Puerto: TIME_SERVER_PORT (definido en Include/config.h, en este caso: "5558")
 - Tópico: "sim/time"
 - Payload (Cuerpo del Mensaje): Un string que contiene dos números flotantes (double) separados por un espacio: el timestamp actual y la velocidad actual.
 - Formato del Mensaje: "sim/time %f %f"

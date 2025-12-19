@@ -1,1 +1,1 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/sil_orchestrator.dir/link.d CMakeFiles/sil_orchestrator.dir/Services/sil_orchestrator.c.o -o sil_orchestrator  /usr/lib/libzmq.so libcjson.a
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/sil_orchestrator.dir/link.d CMakeFiles/sil_orchestrator.dir/Controllers/sil_orchestrator.c.o -o sil_orchestrator  /usr/lib/libzmq.so libcjson.a
